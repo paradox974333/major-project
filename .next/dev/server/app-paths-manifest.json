@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/cables/route": "app/api/cables/route.js",
+  "/api/impact/realtime/route": "app/api/impact/realtime/route.js",
+  "/api/impact/simulate/route": "app/api/impact/simulate/route.js",
+  "/api/space-weather/realtime/route": "app/api/space-weather/realtime/route.js",
+  "/page": "app/page.js"
+}
